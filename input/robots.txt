@@ -4,4 +4,10 @@ Disallow: /game-archive/
 Disallow: /royal-game-of-ur/
 Disallow: /hnefatafl/
 Disallow: /senet/
+Disallow: /mehen/
+Disallow: /latrunculi/
+Disallow: /nine-mens-morris/
+Disallow: /morris/
+Disallow: /cab-run-london/
+
 
