@@ -12,7 +12,7 @@ return await Bootstrapper
     .AddSetting(Keys.LinksUseHttps, true)
     .AddSetting(WebKeys.SiteTitle, "Matthew Regis")
     .AddSetting(WebKeys.SiteDescription, "Hi 👋🏽, I'm Matthew Regis.")
-    .AddSetting("Intro", "Thoughts 💭 from a software engineer 👨🏽💻, mostly tech and dotnet related, but not all.")
+    .AddSetting("Intro", "Software engineer and indie game/app developer 🧑🏽‍💻🎮 working in the UK.")
     .AddSetting("Image", "images/bg.jpg")
     .AddSetting(WebKeys.GenerateSitemap, true)
     .AddSetting(WebKeys.GenerateSearchIndex, true)
