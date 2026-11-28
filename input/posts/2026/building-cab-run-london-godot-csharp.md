@@ -74,7 +74,7 @@ Tags:
 
 After shipping **[Game Archive](/posts/2026/from-pun-to-archive-showcasing-60-historical-games)** with 60 classic board games in Flutter, I fancied building something completely original from scratch—still puzzle-focused, still playable offline in quick sessions, just not another turn-based board.
 
-I've always found London black cabbies fascinating. Passing **The Knowledge** means memorising thousands of London streets, one-way systems, and landmarks in your head. That felt like a brilliant premise for a fast arcade puzzle game.
+I wanted to build a puzzle game and liked having London as a backdrop—a place I often visit. Turning its streets, one-way systems, and landmarks (**The Knowledge**) into a fast route-deduction game in a black cab felt like a brilliant premise.
 
 There was just one catch: **your cab has no brakes.**
 
